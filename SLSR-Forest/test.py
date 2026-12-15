@@ -23,7 +23,7 @@ def get_config(configs):
         config["estimator_configs"].append(configs[i])
     return config
 
-datasets_dir = os.path.join(os.path.dirname(__file__), 'datasets')
+datasets_dir = os.path.dirname(__file__)
 
 datasets = ['Meljuso']
 
